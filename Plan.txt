@@ -1,0 +1,192 @@
+This project is to submit in my college as a academics project to run in my local machine right now so don't use any AI APIs I cant afford If it works then I'll go with any affordable Ai API's after deploying and testing in my local machine and This is only phase 1 plan i have few more.
+Project Overview
+An intelligent platform designed to help job seekers easily create ATS-friendly resumes and maintain up-to-date profiles while providing recruiters with data-driven insights into genuine candidates ready for job switching. The system uses an AI Agent to monitor profile activity, update in real time, and provide readiness scores and job fit predictions. 
+Before starting an Phase 1 give me phase 1 file structure to create in my code base editor and before ending phase1 explain what you have implemented.
+Phase 1 – MVP: Basic System Setup
+Goal: Build the foundation system to allow job seekers and recruiters to register, manage profiles, and generate ATS-friendly resumes.
+Explanation for AI Agent:
+Build an interactive chatbot to collect job seeker’s basic details (Name, Skills, Experience, Certifications).
+Use collected data to generate an ATS-friendly resume in PDF format, optimized for Applicant Tracking Systems.
+Implement a backend to store and retrieve user profiles and resume files securely.
+Implement a recruiter dashboard where recruiters can search and view job seeker profiles.
+
+You have implemented in previous chat.
+Completed this 1.Phase 1 - File Structure Document
+job-platform-mvp/
+├── backend/
+│   ├── src/
+│   │   ├── config/
+│   │   │   ├── database.js
+│   │   │   └── config.js
+│   │   ├── models/
+│   │   │   ├── User.js
+│   │   │   ├── JobSeeker.js
+│   │   │   ├── Recruiter.js
+│   │   │   └── Resume.js
+│   │   ├── routes/
+│   │   │   ├── auth.js
+│   │   │   ├── jobseeker.js
+│   │   │   ├── recruiter.js
+│   │   │   └── resume.js
+│   │   ├── controllers/
+│   │   │   ├── authController.js
+│   │   │   ├── jobseekerController.js
+│   │   │   ├── recruiterController.js
+│   │   │   └── resumeController.js
+│   │   ├── middleware/
+│   │   │   ├── auth.js
+│   │   │   └── validation.js
+│   │   ├── services/
+│   │   │   ├── resumeGenerator.js
+│   │   │   ├── chatbotService.js
+│   │   │   └── pdfService.js
+│   │   ├── utils/
+│   │   │   ├── helpers.js
+│   │   │   └── constants.js
+│   │   └── app.js
+│   ├── uploads/
+│   │   └── resumes/
+│   ├── package.json
+│   └── server.js
+├── frontend/
+│   ├── public/
+│   │   ├── index.html
+│   │   ├── favicon.ico
+│   │   └── manifest.json
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── common/
+│   │   │   │   ├── Header.jsx
+│   │   │   │   ├── Footer.jsx
+│   │   │   │   ├── Loader.jsx
+│   │   │   │   └── ProtectedRoute.jsx
+│   │   │   ├── auth/
+│   │   │   │   ├── Login.jsx
+│   │   │   │   ├── Register.jsx
+│   │   │   │   └── RoleSelection.jsx
+│   │   │   ├── jobseeker/
+│   │   │   │   ├── Dashboard.jsx
+│   │   │   │   ├── Profile.jsx
+│   │   │   │   ├── Chatbot.jsx
+│   │   │   │   ├── ResumeBuilder.jsx
+│   │   │   │   └── ResumePreview.jsx
+│   │   │   └── recruiter/
+│   │   │       ├── Dashboard.jsx
+│   │   │       ├── ProfileSearch.jsx
+│   │   │       ├── CandidateList.jsx
+│   │   │       └── CandidateProfile.jsx
+│   │   ├── pages/
+│   │   │   ├── Home.jsx
+│   │   │   ├── About.jsx
+│   │   │   └── Contact.jsx
+│   │   ├── services/
+│   │   │   ├── api.js
+│   │   │   ├── authService.js
+│   │   │   ├── jobseekerService.js
+│   │   │   └── recruiterService.js
+│   │   ├── utils/
+│   │   │   ├── constants.js
+│   │   │   ├── helpers.js
+│   │   │   └── validation.js
+│   │   ├── contexts/
+│   │   │   ├── AuthContext.jsx
+│   │   │   └── ThemeContext.jsx
+│   │   ├── hooks/
+│   │   │   ├── useAuth.js
+│   │   │   └── useLocalStorage.js
+│   │   ├── styles/
+│   │   │   ├── globals.css
+│   │   │   └── components.css
+│   │   ├── App.jsx
+│   │   └── index.js
+│   ├── package.json
+│   └── README.md
+├── database/
+│   ├── migrations/
+│   │   ├── 001_create_users.sql
+│   │   ├── 002_create_jobseekers.sql
+│   │   ├── 003_create_recruiters.sql
+│   │   └── 004_create_resumes.sql
+│   └── seeds/
+│       └── sample_data.sql
+├── docs/
+│   ├── API_DOCUMENTATION.md
+│   ├── SETUP_GUIDE.md
+│   └── DEPLOYMENT.md
+├── .gitignore
+├── README.md
+└── docker-compose.yml 
+Completed this : 2. Backend - package.json Code 
+Completed this : 3.Backend - server.js Code 
+Completed this : 4.Backend - src/app.js Code 
+Completed this : 5.Backend - src/config/database.js Code 
+Completed this : 6.Backend - src/controllers/authController.js Code 
+Completed this : 7.Backend - src/services/chatbotService.js Code 
+Completed this : 8.Backend - src/services/resumeGenerator.js Code 
+Completed this : 9. Backend - src/routes/auth.js Code 
+Completed this : 10.Backend - src/routes/jobseeker.js Code 
+Completed this : 11.Backend - src/middleware/auth.js & validation.js Code 
+Completed this : 12.Backend - src/routes/resume.js & recruiter.js Code
+Completed this : 13.Backend - src/controllers/jobseekerController.js Code 
+Completed this : 14.Backend - src/controllers/recruiterController.js Code 
+Completed this : 15.Backend - src/controllers/resumeController.js Code 
+Completed this : 16.Backend - src/services/pdfService.js Code 
+Completed this : 17.Backend - Database Models (User.js, JobSeeker.js, Recruiter.js, Resume.js) Code 
+Completed this : 18.Backend - Utils Files constants.js Code
+Completed this : 19.Backend - src/utils/constants.js Code 
+Completed this : 20.Backend - src/config/config.js
+Based on your document, I can see we've completed the backend implementation.
+Now let's continue with the frontend implementation to complete Phase 1. Let me create the remaining frontend files:
+Completed this : 20.Frontend - package.json Code 
+Completed this : 21.Frontend - src/index.js Code 
+Completed this : 22.Frontend - src/App.jsx Code 
+Completed this : 23.Frontend - src/contexts/AuthContext.jsx Code 
+Completed this : 24.Frontend - src/contexts/ThemeContext.jsx
+Completed this : 25.Frontend - src/services/api.js Code 
+Completed this : 26.Frontend - src/services/authService.js Code 
+Completed this : 27.Frontend - src/services/jobseekerService.js Code 
+Completed this : 28.Frontend - src/services/recruiterService.js Code 
+Completed this : 29.Frontend - src/components/common/Header.jsx Code 
+Completed this : 30.Frontend - src/components/common/Footer.jsx Code 
+Completed this : 31.Frontend - src/components/common/Footer.jsx Code
+Completed this : 32.Frontend - src/components/common/ProtectedRoute.jsx Code 
+Completed this : 33.Frontend - src/components/common/Loader.jsx Code 
+Completed this : 34.Frontend - src/components/auth/Login.jsx Code 
+Completed this : 35.Frontend - src/components/auth/Register.jsx Code 
+Completed this : 36.Frontend - src/components/auth/RoleSelection.jsx Code 
+Completed this : 37.Frontend - src/components/auth/RoleSelection.jsx Code 
+Completed this : 38.Frontend - src/components/jobseeker/Dashboard.jsx Code 
+Completed this : 39.Frontend - src/components/jobseeker/Profile.jsx Code 
+Completed this : 40.Frontend - src/components/jobseeker/Chatbot.jsx Code 
+Completed this : 41.Frontend - src/components/jobseeker/ResumeBuilder.jsx Code 
+Completed this : 42.Frontend - src/components/jobseeker/ResumePreview.jsx Code
+Completed this : 43.Frontend - src/components/recruiter/Dashboard.jsx Code 
+Completed this : 44.Frontend - src/components/recruiter/ProfileSearch.jsx Code 
+Completed this : 45.Frontend - src/components/recruiter/CandidateList.jsx Code 
+Completed this : 46.Frontend - src/components/recruiter/CandidateProfile.jsx Code 
+Completed this : 47.Frontend - src/pages/Home.jsx Code 
+Completed this : 48.Frontend - src/pages/About.jsx Code 
+Completed this : 47.Frontend - src/pages/Contact.jsx Code 
+Completed this : 48.Frontend - src/utils/helpers.js Code  
+Completed this : 49.Frontend - src/utils/validation.js Code 
+Completed this : 51.Frontend - src/utils/constants.js Code
+Completed this : 52.Frontend - src/hooks/useAuth.js Code
+Completed this : 53.Frontend - src/hooks/useLocalStorage.js Code 
+Completed this : 54.Frontend - src/styles/globals.css Code 
+Completed this: 56. Frontend - src/styles/components.css Code
+Completed this :57. Frontend - src/styles/components.css Code
+Completed this :58. Frontend - public/index.html Code 
+Completed this :59. Frontend - public/manifest.json Code 
+Completed this :60. Frontend - README.md
+Completed this :61.Database - seeds/sample_data.sql Code 
+Completed this :62.docker-compose.yml Code 
+Completed this :63.Root .gitignore Code 
+Completed this :64.Main README.md Document 
+Continue this : docs/API_DOCUMENTATION.md Document 
+Continue  this : Database Migration Files Code-- database/migrations/004_create_resumes.sql
+
+Continue implementation.
+
+
+
+
